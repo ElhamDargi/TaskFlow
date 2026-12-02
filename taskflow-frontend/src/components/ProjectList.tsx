@@ -24,10 +24,12 @@ function ProjectList() {
   });
 
   return (
-    <div className="min-h-screen bg-gray-50 px-6 py-10">
+    <div className="min-h-screen bg-gray-50 px-4 py-6 sm:px-6 sm:py-10">
       <div className="mx-auto max-w-5xl">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900">Projects</h1>
+        <div className="mb-6 sm:mb-8">
+          <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl">
+            Projects
+          </h1>
           <p className="mt-2 text-gray-500">View and manage your projects.</p>
         </div>
         <button
@@ -60,7 +62,7 @@ function ProjectList() {
             {projects.map((project) => (
               <li
                 key={project.id}
-                className="rounded-xl border border-gray-200 bg-white p-6 shadow-sm"
+                className="rounded-xl border border-gray-200 bg-white p-4 shadow-sm sm:p-6"
               >
                 <h2 className="text-xl font-semibold text-gray-900">
                   {project.name}

@@ -85,11 +85,8 @@ function ProjectList() {
           </ul>
         )}
       </div>
-         {isModalOpen  && (
-        <CreateProjectModal
-          onClose={() => setIsModalOpen(false)}
-        />
-      )}
+
+      {isModalOpen && <CreateProjectModal onClose={() => setIsModalOpen(false)} />}
     </div>
   );
 }

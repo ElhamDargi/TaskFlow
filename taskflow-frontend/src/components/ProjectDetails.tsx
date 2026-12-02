@@ -56,14 +56,13 @@ function ProjectDetails() {
          <TaskList tasks={tasks} projectId={projectId!} />
         )}
       </div>
-      ¨
+
       {isModalOpen && projectId && (
         <CreateTaskModal
           projectId={projectId}
           onClose={() => setIsModalOpen(false)}
         />
       )}
-      
     </div>
   );
 }

@@ -107,10 +107,12 @@ function Dashboard() {
   const pct = (count: number) => (totalTasks === 0 ? 0 : (count / totalTasks) * 100);
 
   return (
-    <div className="min-h-screen bg-gray-50 px-6 py-10">
+    <div className="min-h-screen bg-gray-50 px-4 py-6 sm:px-6 sm:py-10">
       <div className="mx-auto max-w-6xl">
-        <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900">Dashboard</h1>
+        <div className="mb-6 sm:mb-8">
+          <h1 className="text-2xl font-bold text-gray-900 sm:text-3xl">
+            Dashboard
+          </h1>
           <p className="mt-2 text-gray-500">
             An overview of your projects and tasks.
           </p>
